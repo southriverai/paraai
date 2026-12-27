@@ -45,6 +45,19 @@ This creates all the images and tables used in my speed to fly article
 python scripts/create_all_stf.py
 ```
 
+### The speed to fly at Christmas
+The simulator with the thermal model fitted on tracklogs (`paraai/model/atmosphere_model.py`, `paraai/simulator_3.py`) runs on a CPU.
+The trained policy is in `models/neural_policy_christmas.pth`. Run from the project root:
+```bash
+export PYTHONPATH=$PWD
+python script/flight/create_all_stf_christmas.py                         # tables and figures, about a minute
+python script/flight/train_policy_christmas.py --seed 1 --iterations 300 # train your own, about 13 minutes
+python -m pytest tests
+```
+Write your own strategy by extending `FlightPolicyBatchBase` in `paraai/flight_policy_batch.py`.
+
+The 2026 article runs from commit fa028e4, its scripts do not run on later versions.
+
 ### Install GDAL (Windows, Python 3.11)
 Gdal is a shitshow, it does not play well with windows for stupid reasons.
 
