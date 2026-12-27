@@ -45,7 +45,7 @@ This creates all the images and tables used in my speed to fly article
 python scripts/create_all_stf.py
 ```
 
-### The speed to fly in 2027
+### The speed to fly at Christmas
 The simulator with the thermal model fitted on tracklogs (`paraai/model/atmosphere_model.py`, `paraai/simulator_3.py`) runs on a CPU.
 The trained policy is in `models/neural_policy_2027.pth`. Run from the project root:
 ```bash

@@ -1,4 +1,4 @@
-"""Create the tables and figures of "The speed to fly in 2027".
+"""Create the tables and figures of "The speed to fly at Christmas".
 
 python script/flight/create_all_stf_2027.py
 """

@@ -1,4 +1,4 @@
-"""Train the neural network of "The speed to fly in 2027". Runs on a CPU.
+"""Train the neural network of "The speed to fly at Christmas". Runs on a CPU.
 
 python script/flight/train_policy_2027.py --seed 0
 """
