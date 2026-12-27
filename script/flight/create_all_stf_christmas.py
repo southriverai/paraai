@@ -1,6 +1,6 @@
 """Create the tables and figures of "The speed to fly at Christmas".
 
-python script/flight/create_all_stf_2027.py
+python script/flight/create_all_stf_christmas.py
 """
 
 import json
@@ -25,8 +25,8 @@ from paraai.model.model import AircraftModel
 from paraai.simulator_3 import FlightDays, Simulator3, sample_flight_days, simulate_batch
 
 AIRCRAFT = AircraftModel(velocity_max_m_s=10, sink_max_m_s=-1)
-PATH_MODEL = Path("models", "neural_policy_2027.pth")
-PATH_OUTPUT = Path("data", "speed_to_fly_2027")
+PATH_MODEL = Path("models", "neural_policy_christmas.pth")
+PATH_OUTPUT = Path("data", "speed_to_fly_christmas")
 JULY_15 = 195.0
 
 INK, INK_SOFT, GRID = "#191919", "#666666", "#e7e7e7"

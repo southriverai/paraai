@@ -1,6 +1,6 @@
 """Train the neural network of "The speed to fly at Christmas". Runs on a CPU.
 
-python script/flight/train_policy_2027.py --seed 0
+python script/flight/train_policy_christmas.py --seed 0
 """
 
 import argparse
@@ -19,7 +19,7 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--seed", type=int, default=0)
     parser.add_argument("--iterations", type=int, default=PPOSettings.iteration_count)
-    parser.add_argument("--output", type=Path, default=Path("data", "speed_to_fly_2027"))
+    parser.add_argument("--output", type=Path, default=Path("data", "speed_to_fly_christmas"))
     args = parser.parse_args()
     torch.set_num_threads(1)  # the network is small, run several seeds side by side instead
 
